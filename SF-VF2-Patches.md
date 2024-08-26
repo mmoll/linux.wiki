@@ -3,6 +3,6 @@
 
 # Patchwork
 * [Timer](https://patchwork.kernel.org/project/linux-riscv/list/?series=843936)
-* [Clock(1.5 Ghz)](https://patchwork.kernel.org/project/linux-clk/list/?series=858138)
+* [Clock(1.5 Ghz)](https://patchwork.kernel.org/project/linux-clk/list/?series=883222)
 * [PWM](https://patchwork.ozlabs.org/project/linux-pwm/list/?series=418721)
 * [USB Phy](https://patchwork.kernel.org/project/linux-riscv/list/?series=875659)
