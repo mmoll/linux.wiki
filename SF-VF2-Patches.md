@@ -3,5 +3,5 @@
 
 # Patchwork
 * [~Timer~](https://patchwork.kernel.org/project/linux-riscv/list/?series=843936)
-* [PWM](https://patchwork.ozlabs.org/project/linux-pwm/list/?series=418721)
+* [PWM](https://patchwork.ozlabs.org/project/linux-pwm/list/?series=423881)
 * [USB Phy](https://patchwork.kernel.org/project/linux-riscv/list/?series=885815)
